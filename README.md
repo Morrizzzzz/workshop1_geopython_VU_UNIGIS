@@ -17,3 +17,12 @@ The notebooks are based on [this course](https://esciencecenter-digital-skills.g
 |[03_02-1-access-data_chios](03_day_3/03_02-1-access-data_chios.ipynb) | [05-access-data](https://esciencecenter-digital-skills.github.io/geospatial-python/05-access-data.html)|
 
 
+
+27072026
+In the assigment data the Visual.tif were not stored as COG. To convert them to COG the following was done;
+
+!pip install rio-cogeo
+
+!rio cogeo create visual.tif visual_cog.tif
+
+
